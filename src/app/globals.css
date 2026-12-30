@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+  --font-sans: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+
+  /* 따뜻한 흙빛 팔레트 */
+  --color-ink: #3a2c25;
+  --color-ink-soft: #7a6558;
+  --color-clay: #c0714a;
+}
+
+/* 크림 → 연한 살구색 그라데이션. 은은한 빛 번짐을 겹쳐 글래스 카드가 비쳐 보이게 합니다. */
+body {
+  background-color: #fbf3e8;
+  background-image:
+    radial-gradient(60rem 40rem at 10% -10%, rgb(255 250 240 / 0.9), transparent 60%),
+    radial-gradient(40rem 30rem at 100% 30%, rgb(248 198 166 / 0.45), transparent 65%),
+    radial-gradient(45rem 35rem at 0% 100%, rgb(244 186 150 / 0.35), transparent 60%),
+    linear-gradient(165deg, #fdf8f0 0%, #fbeee0 45%, #f7dcc8 100%);
+  background-attachment: fixed;
 }
